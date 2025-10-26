@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar sesión | Cocobongos Music</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burdeos: "#2B002A",
+            burdeosLight: "#3F0040",
+            burdeosAccent: "#5C0060",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-neutral-900 text-white flex items-center justify-center min-h-screen font-sans">
+
+  <!-- ===== CONTENEDOR PRINCIPAL ===== -->
+  <div class="bg-neutral-950 border border-neutral-800 rounded-2xl p-8 w-full max-w-md shadow-lg">
+
+    <!-- Encabezado -->
+    <div class="flex items-center justify-center mb-6">
+      <i data-lucide="music" class="w-7 h-7 text-burdeosAccent"></i>
+      <h1 class="text-xl font-semibold ml-2">Cocobongos Music</h1>
+    </div>
+
+    <h2 class="text-lg font-medium mb-6 text-center">Inicia sesión en tu cuenta</h2>
+
+    <!-- Formulario -->
+    <form class="space-y-5">
+      <div>
+        <label for="email" class="block text-sm text-neutral-400 mb-1">Correo electrónico</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="tucorreo@example.com"
+          class="w-full bg-neutral-900 border border-neutral-700 rounded-xl p-3 text-sm focus:outline-none focus:border-burdeosAccent transition"
+        />
+      </div>
+
+      <div>
+        <label for="password" class="block text-sm text-neutral-400 mb-1">Contraseña</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="••••••••"
+          class="w-full bg-neutral-900 border border-neutral-700 rounded-xl p-3 text-sm focus:outline-none focus:border-burdeosAccent transition"
+        />
+      </div>
+
+      <!-- Recordarme -->
+      <div class="flex items-center justify-between text-sm text-neutral-400">
+        <label class="flex items-center gap-2">
+          <input type="checkbox" class="accent-burdeosAccent" />
+          Recordarme
+        </label>
+        <a href="#" class="hover:text-burdeosAccent transition">¿Olvidaste tu contraseña?</a>
+      </div>
+
+      <!-- Botón -->
+      <button
+        type="submit"
+        class="w-full bg-burdeosAccent hover:bg-burdeosLight transition p-3 rounded-xl font-medium"
+      >
+        Iniciar sesión
+      </button>
+
+      <!-- Separador -->
+      <div class="flex items-center my-4">
+        <hr class="flex-1 border-neutral-800" />
+        <span class="mx-3 text-neutral-500 text-xs">o</span>
+        <hr class="flex-1 border-neutral-800" />
+      </div>
+
+      <!-- Botón alternativo -->
+      <button
+        type="button"
+        class="w-full border border-neutral-700 hover:border-burdeosAccent transition p-3 rounded-xl flex items-center justify-center gap-2 text-sm"
+      >
+        <i data-lucide="user-plus" class="w-4 h-4 text-burdeosAccent"></i>
+        Crear nueva cuenta
+      </button>
+
+      <!-- Volver -->
+      <div class="text-center mt-6">
+        <a href="index.html" class="text-sm text-neutral-400 hover:text-burdeosAccent transition flex items-center justify-center gap-2">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> Volver al inicio
+        </a>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
